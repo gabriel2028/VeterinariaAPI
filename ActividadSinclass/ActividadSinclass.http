@@ -1,0 +1,6 @@
+@ActividadSinclass_HostAddress = http://localhost:5237
+
+GET {{ActividadSinclass_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
